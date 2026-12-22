@@ -1,0 +1,295 @@
+
+/* =================================
+   KISSAN SETU - REGISTER PAGE
+================================= */
+
+.register-page,
+.register-page * {
+  box-sizing: border-box;
+}
+
+.register-page {
+  min-height: 100vh;
+  width: 100%;
+  padding: 35px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #eaf5e9, #f7faf5, #e1f0e4);
+  font-family: Arial, sans-serif;
+  color: #183b2e;
+}
+
+/* REGISTER CONTAINER */
+
+.register-container {
+  width: 100%;
+  max-width: 480px;
+  padding: 32px 35px;
+  background: #ffffff;
+  border: 1px solid #e3eee5;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(0, 65, 35, 0.10);
+}
+
+/* HEADING */
+
+.register-heading {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.register-heading h1 {
+  margin: 0 0 9px;
+  color: #005447;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.register-heading p {
+  margin: 0;
+  color: #64756a;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* ROLE SELECTION */
+
+.register-roles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 23px;
+  padding: 5px;
+  background: #f0f6f0;
+  border-radius: 11px;
+}
+
+.register-roles button {
+  min-height: 43px;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  color: #52665a;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease,
+              color 0.3s ease,
+              border-color 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.register-roles button.active {
+  background: #005447;
+  color: #ffffff;
+  box-shadow: 0 3px 9px rgba(0, 84, 71, 0.18);
+}
+
+.register-roles button:hover:not(.active) {
+  background: #e1eee3;
+  color: #005447;
+}
+
+.register-roles button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* KEYBOARD FOCUS */
+
+.register-roles button:focus-visible,
+.register-eye:focus-visible,
+.register-button:focus-visible,
+.register-login a:focus-visible {
+  outline: 2px solid #087137;
+  outline-offset: 3px;
+}
+
+/* REGISTER FORM */
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.register-form > label {
+  margin: 0 0 7px;
+  color: #263f32;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* INPUT BOX */
+
+.register-input {
+  width: 100%;
+  min-height: 47px;
+  margin-bottom: 17px;
+  padding: 0 13px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  border: 1px solid #dce7df;
+  border-radius: 9px;
+  background: #fbfdfb;
+  color: #13854c;
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.register-input:focus-within {
+  border-color: #087137;
+  box-shadow: 0 0 0 3px rgba(8, 113, 55, 0.10);
+  background: #ffffff;
+}
+
+.register-input > svg {
+  flex-shrink: 0;
+  color: #16834b;
+}
+
+.register-input input {
+  width: 100%;
+  min-width: 0;
+  height: 44px;
+  padding: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #183b2e;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.register-input input::placeholder {
+  color: #89968d;
+  opacity: 1;
+}
+
+/* PASSWORD EYE BUTTON */
+
+.register-eye {
+  flex-shrink: 0;
+  width: 30px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #64756a;
+  cursor: pointer;
+}
+
+.register-eye:hover {
+  color: #005447;
+}
+
+/* SUCCESS / ERROR MESSAGE */
+
+.register-form [role="status"] {
+  margin: 0 0 15px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #f5f8f5;
+  font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* CREATE ACCOUNT BUTTON */
+
+.register-button {
+  width: 100%;
+  min-height: 47px;
+  margin-top: 3px;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 9px;
+  background: #006b35;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease,
+              transform 0.2s ease;
+}
+
+.register-button:hover:not(:disabled) {
+  background: #005127;
+  transform: translateY(-1px);
+}
+
+.register-button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.register-button:disabled {
+  background: #8cae98;
+  cursor: not-allowed;
+}
+
+/* LOGIN LINK */
+
+.register-login {
+  margin: 21px 0 0;
+  text-align: center;
+  color: #65756a;
+  font-size: 13px;
+}
+
+.register-login a {
+  color: #087137;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.register-login a:hover {
+  color: #004b27;
+  text-decoration: underline;
+}
+
+/* TABLET */
+
+@media (max-width: 600px) {
+  .register-page {
+    padding: 22px 14px;
+  }
+
+  .register-container {
+    max-width: 450px;
+    padding: 27px 23px;
+  }
+
+  .register-heading h1 {
+    font-size: 24px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 380px) {
+  .register-container {
+    padding: 23px 17px;
+  }
+
+  .register-heading h1 {
+    font-size: 22px;
+  }
+
+  .register-roles button {
+    font-size: 11px;
+    padding: 8px 5px;
+  }
+
+  .register-input input {
+    font-size: 12px;
+  }
+}

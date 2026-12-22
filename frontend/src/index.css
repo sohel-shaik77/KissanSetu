@@ -1,0 +1,150 @@
+
+/* =================================
+   KISSAN SETU - GLOBAL STYLES
+================================= */
+
+/* GLOBAL RESET */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ROOT SETTINGS */
+
+:root {
+  color-scheme: light;
+  font-family: Arial, Helvetica, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* HTML AND BODY */
+
+html {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: block;
+  background: #edf5e9;
+  color: #26382d;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+}
+
+/* REACT ROOT */
+
+#root {
+  width: 100%;
+  max-width: none;
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  border: none;
+  text-align: left;
+  display: block;
+}
+
+/* HEADINGS */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 0;
+  line-height: 1.25;
+}
+
+/* PARAGRAPHS */
+
+p {
+  margin-top: 0;
+}
+
+/* BUTTONS */
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+/* INPUTS */
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* IMAGES */
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* LINKS */
+
+a {
+  cursor: pointer;
+  color: inherit;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+:focus-visible {
+  outline: 3px solid #2e7d32;
+  outline-offset: 3px;
+}
+
+/* FORM ELEMENTS */
+
+button,
+input,
+select,
+textarea {
+  accent-color: #2e7d32;
+}
+
+/* SELECTION */
+
+::selection {
+  background: #c8e6c9;
+  color: #1b3a22;
+}
